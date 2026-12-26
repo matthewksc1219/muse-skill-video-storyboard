@@ -1,0 +1,5 @@
+name: video_storyboard
+title: 分鏡圖板與提示詞 Video Storyboard
+description: 為指定場景做分鏡圖板同對應影片生成提示詞，維持角色、服裝、道具同地點連續性。
+category: Media
+include_in_prompt: true
